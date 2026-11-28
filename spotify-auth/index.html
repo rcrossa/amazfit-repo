@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Conectar Spotify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Conectar Spotify</h1>
+    <p>Usá un navegador privado y confiable. No compartas la transferencia.</p>
+    <p id="status">Iniciá la autorización en esta misma pestaña.</p>
+    <button id="start" type="button">Autorizar Spotify</button>
+    <label for="handoff">Transferencia privada para Settings de Zepp</label>
+    <textarea id="handoff" rows="6" readonly></textarea>
+    <p>Copiala en Settings, cerrá esta pestaña y borrala del portapapeles.</p>
+  </main>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
