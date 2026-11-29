@@ -1,6 +1,6 @@
 // Public OAuth client: never add a client secret or third-party scripts here.
 const CLIENT_ID = '1e4b1dcfe1a649ff8eb555e4835eee16';
-const SCOPES = 'user-read-playback-state user-modify-playback-state user-read-currently-playing';
+const SCOPES = 'user-read-playback-state user-modify-playback-state user-read-currently-playing user-library-read playlist-read-private playlist-read-collaborative';
 const SESSION_KEY = 'spotify_pkce_session';
 const MAX_AGE = 10 * 60 * 1000;
 
